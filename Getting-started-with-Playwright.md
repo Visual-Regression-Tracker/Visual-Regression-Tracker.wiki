@@ -1,0 +1,63 @@
+Let’s write some tests in JS with **Playwright** and **agent-playwright** library for integration with **Visual Regression Tracker**
+
+### Test scenario
+1. Open google homepage
+1. Validate screenshot 
+1. Search by keyword `Visual regression tracker`
+1. Validate screenshot 
+
+### Prerequisites 
+1. Visual regression tracker service up and running. [Setup steps](https://github.com/Visual-Regression-Tracker/Visual-Regression-Tracker#set-up)
+1. Copy `projectId` and `apiKey` from console or via UI
+![Prerequisites ](https://api.monosnap.com/file/download?id=0C3UiMfEqV6cjBSVIIlbUGekU8G9LG)
+
+### Clone example project [Visual-Regression-Tracker/examples-js](https://github.com/Visual-Regression-Tracker/examples-js)
+`$ git clone https://github.com/Visual-Regression-Tracker/examples-js.git`
+
+`$ cd examples-js/`
+
+`$ npm install`
+
+### Update configuration
+Open `playwright.spec.ts` and update `config` object
+```
+const config: Config = {
+ apiUrl: "http://localhost:4200",
+ branchName: "develop",
+ projectId: "projectId",
+ token: "apiKey", 
+};
+
+```
+
+### Run tests
+`$ npm run test:agent_playwright `
+
+Test failed as baseline was not found, follow by url, review image and accept it
+![Run tests](https://im6.ezgif.com/tmp/ezgif-6-c7e2727ed289.gif)
+
+### Accept baseline for every assertion
+Repeat previous step for every assertion
+
+Now we have all needed baselines so next time we run the test it may fail if the image is different from the baseline
+
+### Diff found
+In case difference is greater than acceptable threshold (default 1%) it will be highlighted
+![Diff found](https://api.monosnap.com/file/download?id=vCMvSdItaOaUgUDBx8E4dDNVjDblvz)
+
+### Ignore areas
+In case image contains part that should be ignored during searching for diff we could mark them
+![Ignore areas](https://im6.ezgif.com/tmp/ezgif-6-89710fff6f5a.gif)> 
+
+### TestVariation history 
+Through the time you will be replacing the baseline image with the most recent one. Still it’s possible to revisit the whole history of baseline changes 
+
+### Image dimension mismatch
+In case the page height depends on content (like google search result page) it’s likely to get different image sizes so pixel by pixel comparison would not work. Take control of this data to keep test results consistent.
+
+
+### How to improve stability
+* Control animation on the page - any moving part gonna bright flakiness in your tests so find the fay to control or disable it
+* Handle dynamic data - don’t forget to prepare system under test for taking a screenshot by setting up needed precondition 
+* Third party iframes - mark them with ignore regions or mock third party data
+* Take screenshots using reproducible environment 
