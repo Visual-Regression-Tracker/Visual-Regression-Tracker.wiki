@@ -25,7 +25,7 @@ const config: Config = {
  apiUrl: "http://localhost:4200",
  branchName: "develop",
  projectId: "projectId",
- token: "apiKey", 
+ apiKey: "apiKey", 
 };
 
 ```
