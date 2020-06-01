@@ -34,7 +34,7 @@ const config: Config = {
 `$ npm run test:agent_playwright `
 
 Test failed as baseline was not found, follow by url, review image and accept it
-![Run tests](https://im6.ezgif.com/tmp/ezgif-6-c7e2727ed289.gif)
+![Run tests](https://github.com/Visual-Regression-Tracker/Visual-Regression-Tracker/blob/master/public/run_new_test.gif)
 
 ### Accept baseline for every assertion
 Repeat previous step for every assertion
@@ -47,7 +47,7 @@ In case difference is greater than acceptable threshold (default 1%) it will be 
 
 ### Ignore areas
 In case image contains part that should be ignored during searching for diff we could mark them
-![Ignore areas](https://im6.ezgif.com/tmp/ezgif-6-89710fff6f5a.gif)> 
+![Ignore areas](https://github.com/Visual-Regression-Tracker/Visual-Regression-Tracker/blob/master/public/ignore_area.gif?raw=true)> 
 
 ### TestVariation history 
 Through the time you will be replacing the baseline image with the most recent one. Still it’s possible to revisit the whole history of baseline changes 
