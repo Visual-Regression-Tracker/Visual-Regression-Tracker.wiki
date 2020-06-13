@@ -63,6 +63,7 @@ describe("Storybook example", () => {
 ```
 ## Add test
 Like described in [Storybook tutorial for visual testing](https://storybook.js.org/docs/testing/automated-visual-testing/) we could access needed component by providing it's parameter in url
+
 Let's define `storybookUrl`
 ```
 const storybookUrl = "https://uber.github.io/react-vis/website/dist/storybook/iframe.html"
