@@ -1,7 +1,7 @@
 ## Intro
 [Storybook](https://storybook.js.org/) provide you with ability to test your frontend components in isolated environment and helps to showcase how they works and looks with different configurations. 
 
-Here you could see some [real examples](https://storybook.js.org/docs/examples/)
+Here you could see some [examples](https://storybook.js.org/docs/examples/)
 
 
 For learning purposes we gonna test open-source collection of react components to render common data visualization charts [React-vis](https://github.com/uber/react-vis) that has publicly open [Storybook](https://uber.github.io/react-vis/website/dist/storybook/index.html)
