@@ -123,22 +123,16 @@ it.each([
 });
 ``` 
 ## Failed results
-Due to randomised data in chart components every test run we gonna have different plots and that is unacceptable for visual testing
+Due to randomised data in some components, every test run for them we gonna have different images and that is unacceptable for visual testing
 
 This is what you see if difference found
 ![failed results](https://github.com/Visual-Regression-Tracker/Visual-Regression-Tracker/blob/master/public/storybook_tutorial/fail_results.png)
 ![diff](https://github.com/Visual-Regression-Tracker/Visual-Regression-Tracker/blob/master/public/storybook_tutorial/diff.gif)
 
 ## Remove randomness
-_IMPORTANT: as we don't own storybook code in the example we could not set up needed preconditions in storybook that is much better then configuring knobs in runtime_
 It's crucial that you know what you are testing and setup system under test into needed state.
-* Prepare needed state in storybook (better)
-* 
-
-## Success results
-Some components in this storybook does not have data generation and could provide consistent result
-
-![pass results](https://github.com/Visual-Regression-Tracker/Visual-Regression-Tracker/blob/master/public/storybook_tutorial/pass_results.png)
+* Prepare needed state in storybook
+* Add ignore region
 
 ## List of baselines 
 All accepted baselines will be used to assert next versions
