@@ -3,7 +3,6 @@
 
 Here you could see some [examples](https://storybook.js.org/docs/examples/)
 
-
 For learning purposes we gonna test open-source collection of react components to render common data visualization charts [React-vis](https://github.com/uber/react-vis) that has publicly open [Storybook](https://uber.github.io/react-vis/website/dist/storybook/index.html)
 
 Libraries used: 
@@ -133,8 +132,16 @@ This is what you see if difference found
 ## Remove randomness
 It's crucial that you know what you are testing and setup system under test into needed state.
 
-In case your image contains parts where difference not important and should be ignored during comparison - mar this as ignore area 
+In case your image contains parts where difference not important and should be ignored during comparison - mark this as ignore area 
+![ignore area](https://github.com/Visual-Regression-Tracker/Visual-Regression-Tracker/blob/master/public/storybook_tutorial/ignore.gif)
 
 ## List of baselines 
 All accepted baselines will be used to assert next versions
 ![Test variations](https://github.com/Visual-Regression-Tracker/Visual-Regression-Tracker/blob/master/public/storybook_tutorial/testVariations.png)
+
+## Conclusion
+[Source code](https://github.com/Visual-Regression-Tracker/examples-js/tree/master/storybook_example)
+
+More examples:
+* [JavaScript](https://github.com/Visual-Regression-Tracker/examples-js)
+* [Java](https://github.com/Visual-Regression-Tracker/examples-java)
