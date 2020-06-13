@@ -133,6 +133,8 @@ This is what you see if difference found
 ## Remove randomness
 It's crucial that you know what you are testing and setup system under test into needed state.
 
+In case your image contains parts where difference not important and should be ignored during comparison - mar this as ignore area 
+
 ## List of baselines 
 All accepted baselines will be used to assert next versions
 ![Test variations](https://github.com/Visual-Regression-Tracker/Visual-Regression-Tracker/blob/master/public/storybook_tutorial/testVariations.png)
