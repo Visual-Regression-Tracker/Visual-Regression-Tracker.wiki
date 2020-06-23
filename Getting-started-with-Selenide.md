@@ -32,7 +32,7 @@ add **sdk-java** dependency
 ### Configure Visual Regression Tracker and add image assertion
 Open `GoogleSearchTest.java` and add configuration to establish connection with service
 ```java
-Config config = new Config(
+VisualRegressionTrackerConfig config = new VisualRegressionTrackerConfig(
     // apiUrl - URL to Visual Regression Tracker backend
     "http://localhost:4200",
     
