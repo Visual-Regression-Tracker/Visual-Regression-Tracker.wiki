@@ -7,9 +7,7 @@ Let’s write some tests in JS with **Playwright** and **agent-playwright** libr
 1. Validate screenshot 
 
 ### Prerequisites 
-1. Visual regression tracker service up and running. [Setup steps](https://github.com/Visual-Regression-Tracker/Visual-Regression-Tracker#set-up)
-1. Copy `projectId` and `apiKey` from console or via UI
-![Prerequisites ](https://api.monosnap.com/file/download?id=0C3UiMfEqV6cjBSVIIlbUGekU8G9LG)
+* Visual regression tracker service is up and running. [Setup steps](https://github.com/Visual-Regression-Tracker/Visual-Regression-Tracker#set-up)
 
 ### Clone example project [Visual-Regression-Tracker/examples-js](https://github.com/Visual-Regression-Tracker/examples-js)
 `$ git clone https://github.com/Visual-Regression-Tracker/examples-js.git`
