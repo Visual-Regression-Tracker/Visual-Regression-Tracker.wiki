@@ -12,7 +12,7 @@ Let’s write some tests in JS with **Playwright** and **agent-playwright** libr
 ### Clone example project [Visual-Regression-Tracker/examples-js](https://github.com/Visual-Regression-Tracker/examples-js)
 `$ git clone https://github.com/Visual-Regression-Tracker/examples-js.git`
 
-`$ cd examples-js/`
+`$ cd examples-js/agent-playwright`
 
 `$ npm install`
 
