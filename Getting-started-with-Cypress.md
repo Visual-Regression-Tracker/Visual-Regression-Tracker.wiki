@@ -65,4 +65,19 @@ cy.track("With additional options", {
 ### Run tests
 You could run example tests by starting cypress `npx cypress open` and selecting needed suite.
 
+As there is no baseline we expect our test to fail with the link to follow and review taken image.
+![init run](https://github.com/Visual-Regression-Tracker/Visual-Regression-Tracker/blob/master/public/cypress_tutorial/init_run.png)
+
+### Accept baselines
+Follow the link in exception and accept image if it's as you expected
+![success run](https://github.com/Visual-Regression-Tracker/Visual-Regression-Tracker/blob/master/public/cypress_tutorial/success_run.png)
+
+### Diff found 
+In case difference is greater than acceptable threshold (default 1%) it will be highlighted
+![diff](https://github.com/Visual-Regression-Tracker/Visual-Regression-Tracker/blob/master/public/cypress_tutorial/diff.gif)
+
+### Ignore areas
+In case image contains part that should be ignored during searching for diff we could mark them
+![Ignore areas](https://github.com/Visual-Regression-Tracker/Visual-Regression-Tracker/blob/master/public/ignore_area.gif?raw=true)
+
 
