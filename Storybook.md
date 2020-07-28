@@ -27,7 +27,7 @@ Set up config object with your data
 const config = {
   apiUrl: "http://localhost:4200",
   branchName: "develop",
-  projectId: "90e3b95d-6468-4771-a2e7-7bc7d3ca2b1b",
+  project: "90e3b95d-6468-4771-a2e7-7bc7d3ca2b1b",
   apiKey: "W5KJ9ZGXRV458AH1XZEJ8WF284ED",
 };
 ``` 
