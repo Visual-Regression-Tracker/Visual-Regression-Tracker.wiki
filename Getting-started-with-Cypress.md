@@ -20,7 +20,7 @@ Open `cypress.json` set environment variables with your data
 ```json
 {
   "env": {
-    "vrt_config": {
+    "visualRegressionTracker": {
       "apiUrl": "http://localhost:4200",
       "project": "Default project",
       "apiKey": "F3GCS56KVA4168HAN53YN31ASSVG",
