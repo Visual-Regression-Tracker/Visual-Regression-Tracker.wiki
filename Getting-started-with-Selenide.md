@@ -111,17 +111,15 @@ Make sure that you are controlling the content of the page you are testing to av
 In case when some regions are not important for comparison - you could exclude them:
 ![ignore area](https://github.com/Visual-Regression-Tracker/Visual-Regression-Tracker/blob/master/public/selenide_tutorial/ignore.gif)
 ### Diff tolerance
-By default every image comparison comes with `1%` diff tolerance.
 
-That means that `1` pixel from `10x10` image could be different.
+Diff tolerance could  be configurable for every assertion for example:
 
-This could  be configurable for every assertion for example to react on any pixel change:
 ```java
 vrt.track(
      "Search result page",
      image,
      TestRunOptions.builder()
-          .diffTollerancePercent(0)
+          .diffTollerancePercent(2)
           .build()
 );
 ```
