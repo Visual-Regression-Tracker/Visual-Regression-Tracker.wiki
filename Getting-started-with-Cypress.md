@@ -53,7 +53,6 @@ Viewport is taken from `Cypress.config()`
 
 Browser is taken from `Cypress.browser.name`
 
-By default `diffTollerancePercent` is set to `0`
 ```js
 cy.track("With additional options", {
       os: "MacOS",
