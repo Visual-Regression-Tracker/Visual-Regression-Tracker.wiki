@@ -53,12 +53,12 @@ Viewport is taken from `Cypress.config()`
 
 Browser is taken from `Cypress.browser.name`
 
-By default `diffTollerancePercent` is set to `1`
+By default `diffTollerancePercent` is set to `0`
 ```js
 cy.track("With additional options", {
       os: "MacOS",
       device: "Cloud agent",
-      diffTollerancePercent: 0,
+      diffTollerancePercent: 1,
 })
 ```
 
@@ -73,7 +73,7 @@ Follow the link in exception and accept image if it's as you expected
 ![success run](https://github.com/Visual-Regression-Tracker/Visual-Regression-Tracker/blob/master/public/cypress_tutorial/success_run.png)
 
 ### Diff found 
-In case difference is greater than acceptable threshold (default 1%) it will be highlighted
+In case difference is greater than acceptable threshold it will be highlighted
 ![diff](https://github.com/Visual-Regression-Tracker/Visual-Regression-Tracker/blob/master/public/cypress_tutorial/diff.gif)
 
 ### Ignore areas
