@@ -40,7 +40,7 @@ Repeat previous step for every assertion
 Now we have all needed baselines so next time we run the test it may fail if the image is different from the baseline
 
 ### Diff found
-In case difference is greater than acceptable threshold (default 1%) it will be highlighted
+In case difference is greater than acceptable threshold it will be highlighted
 ![Diff found](https://api.monosnap.com/file/download?id=vCMvSdItaOaUgUDBx8E4dDNVjDblvz)
 
 ### Ignore areas
