@@ -140,7 +140,7 @@ All accepted baselines will be used to assert next versions
 ![Test variations](https://github.com/Visual-Regression-Tracker/Visual-Regression-Tracker/blob/master/public/storybook_tutorial/testVariations.png)
 
 ## Conclusion
-[Source code](https://github.com/Visual-Regression-Tracker/examples-js/tree/master/storybook_example)
+[Source code](https://github.com/Visual-Regression-Tracker/examples-js/tree/master/storybook)
 
 More examples:
 * [JavaScript](https://github.com/Visual-Regression-Tracker/examples-js)
