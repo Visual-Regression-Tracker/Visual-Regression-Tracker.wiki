@@ -51,6 +51,7 @@ Create instance of `VisualRegressionTracker` class with created config
 @Before
 public void setUp() {
     vrt = new VisualRegressionTracker(config);
+    vrt.start();
 }
 ```
 Add assertion at the end of existing test
