@@ -1,3 +1,11 @@
+# Helm chart 
+External repository with example
+
+https://github.com/kokuwaio/helm-charts/tree/main/charts/visual-regression-tracker
+
+
+# Manual setup
+
 The following example consists of a single backend pod and a single frontend pod, both running in the `default` namespace. Each of the Services have been configured as `type: LoadBalancer`. This means that external load balancers will be created for both of these services, so that they will be accessible from outside the cluster. As described [here](https://kubernetes.io/docs/tasks/access-application-cluster/create-external-load-balancer/), `This feature is only available for cloud providers or environments which support external load balancers`. The IP addresses that get exposed can be given for the `APP_FRONTEND_URL` and `REACT_APP_API_URL` environment variables, but ideally you would set up DNS records for those IPs and use those instead.
 
 # Backend resources
