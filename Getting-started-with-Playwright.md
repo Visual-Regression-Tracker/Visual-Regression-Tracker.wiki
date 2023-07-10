@@ -22,7 +22,7 @@ Open `playwright.spec.ts` and update `config` object
 const config: Config = {
  apiUrl: "http://localhost:4200",
  branchName: "develop",
- projectId: "projectId",
+ project: "projectId",
  apiKey: "apiKey", 
 };
 
