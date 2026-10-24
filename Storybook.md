@@ -33,7 +33,9 @@ const config = {
 ``` 
 
 ## Create suite and set up preconditions
-Before test suite we need to start browser and establish connection to VRT service as well as close it after
+Before test suite we need to start browser and start a VRT build, as well as close the browser and stop the build after.
+
+`PlaywrightVisualRegressionTracker` takes the browser name as a string (`browserType.name()`, e.g. `"chromium"`) and the config object, in that order.
 ```
 const { chromium } = require("playwright");
 const {
@@ -51,11 +53,13 @@ describe("Storybook example", () => {
     browser = await browserType.launch();
     context = await browser.newContext();
     page = await context.newPage();
-    vrt = new PlaywrightVisualRegressionTracker(config, browserType);
+    vrt = new PlaywrightVisualRegressionTracker(browserType.name(), config);
+    await vrt.start();
   });
 
-  afterAll(() => {
-    browser.close();
+  afterAll(async () => {
+    await browser.close();
+    await vrt.stop();
   });
 });
 
